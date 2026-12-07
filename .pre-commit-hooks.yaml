@@ -7,18 +7,19 @@
     - '--no-warn-ignored'
   additional_dependencies:
     - '@eslint/js@10.0.1'
-    - '@paulhfischer/eslint-config-javascript@2.6.0'
-    - '@paulhfischer/prettier-config@2.2.0'
+    - '@paulhfischer/eslint-config-javascript@2.7.0'
+    - '@paulhfischer/prettier-config@2.3.0'
+    - '@typescript-eslint/parser@8.74.0'
     - '@typescript-eslint/utils@8.74.0'
     - eslint@10.16.0
     - eslint-config-prettier@10.1.9
-    - eslint-import-resolver-typescript@4.4.5
+    - eslint-import-resolver-typescript@4.4.6
     - eslint-plugin-html@8.2.1
-    - eslint-plugin-import-x@4.18.1
+    - eslint-plugin-import-x@4.19.0
     - eslint-plugin-jinja2-processor@2.0.0
     - eslint-plugin-prettier@5.5.7
-    - globals@17.14.0
-    - prettier@3.10.1
+    - globals@17.15.0
+    - prettier@3.10.2
     - typescript@6.0.3
     - typescript-eslint@8.74.0
   types:
